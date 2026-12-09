@@ -28,6 +28,6 @@ I partner with boards, shareholders, founders, and corporate learning teams to *
 
 ## Connect & Collaborate
 
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** [(https://www.linkedin.com/in/minaadeel]
 - **Executive & Training Inquiries:** `mina.adel@live.co.uk` | `+201000019032`
 - **Training & Advisory Decks / Frameworks:** [Add link or pin repositories below]
