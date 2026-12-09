@@ -1,36 +1,33 @@
-# Mina Adel Roushdey, MBA
+# Mina Adel Roushdey, MBA, LSSBB, CAPM
 
-**Managing Director · Executive Consultant · Corporate Trainer**
-Cairo, Egypt · Arabic · English · French
+### Managing Director & Regional Executive | Cross-Border P&L & Lean Transformation (Egypt, GCC, MEA & International)
+### Corporate & Freelance Trainer | Leadership, Operations & Strategic Execution
 
-I run businesses, fix how they operate, and teach people to lead them. Over 15 years I have led general management, P&L and commercial strategy, built customer operations across 25+ markets, and re-engineered operating models through Lean and organisational redesign. I turn strategy into routines a team can actually run.
+Based in **Cairo, Egypt** · Operating across **Egypt, GCC, MEA & International Markets** · Fluent in **Arabic, English & French**
 
 ---
 
-### What I do
+## Executive & Advisory Snapshot
 
-| Practice | Focus |
-|---|---|
-| **Managing Director** | General management, P&L ownership, commercial growth, FMCG import and distribution, ERP/CRM transformation, supply chain, governance |
-| **Executive Consultant** | Operating models, organisational design, process redesign, performance management, business transformation for founders and SMEs |
-| **Corporate Trainer** | Leadership and management academies, customer experience, sales, negotiation, conflict and communication skills |
+I partner with boards, shareholders, founders, and corporate learning teams to **scale regional operations, turn around P&L performance, and build high-accountability leadership teams**.
 
-### Selected experience
+- **15+ Years Executive & Regional Leadership** across Egypt, MEA, and Africa (including **Nordix Global**, **Vivo Global**, **Ragab Sons Retail**, and **Spinneys**)
+- **Full P&L & Multi-Site Execution:** From building greenfield distribution/omnichannel operations to leading a **600-employee, 70-branch retail division** and cutting operating costs by **30%** through Lean restructuring
+- **Regional Commercial & Market Expansion:** Leading **65+ team members across 25+ MEA markets**, reducing early-stage churn by **14%**, and growing repeat business by **44%**
+- **Corporate & Freelance Training:** Delivering practical workshops and executive coaching in strategic management, operational excellence, Lean Six Sigma, project governance, and commercial execution
 
-- **Managing Director and Co-Founder, Nordix Global** (FMCG import and distribution), building a founder-run operation into a governed organisation with five functional pillars, KPI scorecards and quarterly reviews
-- **Regional Director, MEA and Africa, Vivo Global**: built customer service and contact-center operations across 25+ markets with a team of 65+
-- **Managing Director, Ragab Sons Retail**: led a 600-person customer operations division across a 70-branch network; a Lean restructuring reduced operating costs by 30%
+---
 
-### Credentials
+## Credentials & Core Capabilities
 
-MBA, Strategic Management (AASTMT, 2024) · DBA candidate · Six Sigma Black Belt · Lean Management · Certified Corporate Trainer (vivo China) · Roundtable Leader, CX Transformation Summit
+- **Education & Certifications:** MBA in Strategic Management (GPA 3.8/4.0) · Lean Six Sigma Black Belt (LSSBB) · CAPM
+- **Executive Mandates:** Chief Executive Officer (CEO) · Managing Director (MD) · Country Manager · Group Operations Director · General Manager
+- **Training & Advisory Focus:** Strategic Planning & Execution · Operational & Lean Transformation · Multi-Site & Supply Chain Governance · Leadership & Performance Enablement
 
-### Open-source work
+---
 
-I am packaging the frameworks I use with clients as reusable [Claude](https://claude.com) skills: workshop design, training-needs proposals, business diagnostics and project kickoff packs.
+## Connect & Collaborate
 
-> Repository: **executive-skills** (coming soon)
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/minaadeel)
+- **LinkedIn:** [Add your LinkedIn profile URL]
+- **Executive & Training Inquiries:** `mina.adel@live.co.uk` | `+201000019032`
+- **Training & Advisory Decks / Frameworks:** [Add link or pin repositories below]
